@@ -39,14 +39,17 @@ The scripts take care of the DNN version currently running, i.e. you do not have
 ## Q & A
 
 Q: What is the risk of applying the scripts?
+
 A: If you do not apply PrepareDNNUpgrade.sqlscript, you might face upgrade issues
 
 Q: How do the scripts improve performance of 3rd party extensions?
+
 A: 3rd party extensions will benefit, when using core methods, however current script versions don’t include optimization for specific tables and procedures
 
 Q: Does prepare_for_DNN_upgrade.sql undo all the changes previously applied
+
 A: No, it just makes sure, DNN upgrades should run without issues, by removing schemabinding and applying version specific modifications, if DNN scripts are not properly written for re-run.
 
 Q: How do I resolve, if the script didn't succeed or the DNN application restarted during execution?
+
 A: You may run any of the scripts using e.g. SQL Server Management Studio, but need to replace {databaseOwner} and {objectQualifier} tokens with the appropriate values from web.config (by default {databaseOwner} is 'dbo.' (without quotes) and {objectQualifier} is an empty string.
----
