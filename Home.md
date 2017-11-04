@@ -1,14 +1,31 @@
-# dnnTurbo Scripts - improving your DNN Database
-## dnnTurbo Scripts are a set of SQL scripts, which improve stability and performance of DNN Platform (aka DotNetNuke)
+# Overview
 
-dnnTurbo SQL Scripts are designed to improve stability and performance of the database used by your DNN websites. This is achieved by improving the database schema (fixing issues, enforce referential integrity and improving indexes) and the code to query it (using calculated columns, indexed views and improved functions and procedures). The schema remains fully compatible with DNN default schema, however, you'll have to run TurboUnschema.sql prior to any DNN upgrade, to remove schema binding from several functions and views.
+dnnScript contains a number of SQL Scripts for [DNN Platform](https://dotnetnuke.codeplex.com) (formerly known as DotNetNuke).
 
-The scripts are currently available for all DNN Platform versions 7.1.2 up to current release. 
+Please select appropriate script from the download list on the right hand side of the [download page](/releases/).
 
-Version 0 of the TurboDNN package consists of a number of prepared SQL files for DNN, please refer to readme.html for instructions.
+## TurboDNN Scripts
 
-If you have questions, please use discussion forum.
+**[TurboDNN](/wikipage?title=TurboDNN%20Scripts)** is a set of scripts, to optimize the database for improved performance and stability. Please read [instructions](/wikipage?title=TurboDNN%20Scripts) carefully and make sure, to apply the appropriate version only.
 
-If you encounter a bug, please report on issues page.
+## Maintenance Scripts
 
-This project is under active development for best performance of your DNN platform.
+There are a few maintenance tasks, which cannot be (easily) performed from UI. The following scripts are currently provided:
+
+*   **Remove all Deleted Users** - removes soft-deleted users from the DNN platform, please read [here](http://www.dnnsoftware.com/community-blog/cid/155027/quick-tip-getting-rid-of-spam-users) for details.
+*   **Delete all Register Notifications** - deletes all pending admin notifications about new user registrations
+*   **Take Over Password** - installs a stored procedure to take over password from a different user
+*   **Truncate Eventlog** - truncates eventlog, if scheduler cleanup job and UI delete options fail (automatic maintenance for EventLog and Exceptions tables included in any TurboDNN base script)
+
+## Data Correction
+
+*   **Adjust Content Items** - Make sure, necessary content items are created and orphaned items are deleted (will be included in TurboDNN 1.0+)
+)
+*   **Adjust Eventlog Types** - make sure all types are declared and properly named (will be included in TurboDNN 1.0+)
+*   **Adjust HostSettings** - validates values of system settings to be of appropriate type and in allowed range or value list (will be included in TurboDNN 1.0+)
+*   **Adjust PortalSettings** - validates values of website settings to be of appropriate type and in allowed range or value list (will be included in TurboDNN 1.0+)
+*   **Adjust Tab Settings**  - validates values of page settings to be of appropriate type and in allowed range or value list (will be included in TurboDNN 1.0+)
+*   **Adjust Roles** - corrects role data and makes sure administrators and registered users roles are properly linked (will be included in TurboDNN 1.0+)
+*   **Adjust Permissions** - make sure, necessary page, module and folder permissions are granted and unnecessary or dangerous permissions are removed (included in any TurboDNN.sql base script)
+*   **Fix Duplicate TabUrls** - make sure, there are no duplicate URLs for different pages (included in in any TurboDNN.sql base script)
+*   **Fix PortalSettings** - Corrects an upgrade issue with duplicate site settings in DNN 7.3.2 - 7.3.4 (in any TurboDNN.sql base script)
