@@ -6,7 +6,7 @@ Please select appropriate script from the download list on the right hand side o
 
 ## TurboDNN Scripts
 
-**[TurboDNN](/wikipage?title=TurboDNN%20Scripts)** is a set of scripts, to optimize the database for improved performance and stability. Please read [instructions](/wikipage?title=TurboDNN%20Scripts) carefully and make sure, to apply the appropriate version only.
+**TurboDNN is a set of scripts, to optimize the database for improved performance and stability. Please read [[instructions|TurboDNN Scripts]] carefully and make sure, to apply the appropriate version only.
 
 ## Maintenance Scripts
 
